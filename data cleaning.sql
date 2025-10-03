@@ -1,7 +1,5 @@
 /*
-
 Cleaning Data in SQL Queries
-
 */
 
 
@@ -11,7 +9,6 @@ From PortfolioProject.dbo.NashvilleHousing
 --------------------------------------------------------------------------------------------------------------------------
 
 -- Standardize Date Format
-
 
 Select saleDateConverted, CONVERT(Date,SaleDate)
 From PortfolioProject.dbo.NashvilleHousing
